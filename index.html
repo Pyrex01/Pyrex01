@@ -1,93 +1,178 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="./css/intialized.css" rel="stylesheet">
-    <link href="./css/main.css" rel="stylesheet">
-    <title>Riyan's Portfolio</title>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./css/intialized.css" rel="stylesheet">
+  <link href="./css/main.css" rel="stylesheet">
+  <title>Riyan Khan | Portfolio</title>
 </head>
 <body>
-    <img class="bg" src="https://pyrex01.github.io/Pyrex01/assets/page-bg.jpg" alt="">
-    <nav class="navbar">
-        <img class="profile-image" src="https://pyrex01.github.io/Pyrex01/assets/profile.png" alt="">
-        <a href="#about-me" class="nav-element" name="aboutMeElement"> About Me</a>
-        <a href="#languageStory" class="nav-element">Language Story</a>
-        <a href="#techStack" class="nav-element">Tech Stack</a>
-        <a href="#intest" class="nav-element">Intrests</a>
-        
-        <div class="social">
-            <a href="https://www.instagram.com/pyrex.001/">
-                <img class="instagram" src="https://pyrex01.github.io/Pyrex01/assets/instagram-logo.png" alt="instagram profile here">
-            </a>
-            <a href="https://www.linkedin.com/in/riyan-khan-738793199/">
-                <img class="instagram" src="https://pyrex01.github.io/Pyrex01/assets/linkedin.png" alt="instagram profile here">
+  <img class="bg" src="./assets/page-bg.jpg" alt="Background texture">
 
-            </a>
-        </div>
-    </nav>
-    <p class="heading">Hi, its Riyan here!</p>
-    <main class="container">
-        <article class="content-about-me" id="about-me">
-            <h1>About me</h1>
-            <p>Hi , I am a student keen to know more about almost everything .
-                I prefer to keep my learning rate rising if not constant . 
-                I came from town called mumbra in Maharashtra India . learned almost everything from youtube
-                not gonna lie , and stackover flow and articles on web . My seniors and elders have always told me that I am a quick learner
-                want to put that ability to a greate use.
-            </p>
-        </article>
+  <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav">
+    Menu
+  </button>
 
+  <nav class="navbar" id="site-nav">
+    <img class="profile-image" src="./assets/profile.png" alt="Riyan Khan profile picture">
 
-        <article class="content-language" id="languageStory">
-            <h1>Language story</h1>
-                <img class="language-logo"src="https://pyrex01.github.io/Pyrex01/assets/python.png" alt="">
-                <p class="language-content">I learned Python in my early college days. I started it because I had already done C (which is not included) and thought why not add another ability to my arsenal. As soon as I learned it the first project I made was a calculator. Electronics have always attracted me I learned what is Raspberry-pi (I learned C too because of Arduino) I codded few things on my on like switching states over local network sockets it was fun,  and then moved on to Django because adding user data to the database using the website was too exciting back then.</p>
-                <img class="language-logo" src="https://pyrex01.github.io/Pyrex01/assets/javascript.png" alt="">
-                <p class="language-content">The story of javascript goes from my Jr. College days, I had opted for I.T which had basic web development in it, javascript is actually the first programming Language I got to actually know. Although my true learning of javascript was after python while implementing Django for Front End element control. Later got to know about frameworks like React and learned it pretty enough. </p>
-                <img class="language-logo"src="https://pyrex01.github.io/Pyrex01/assets/java.png" alt="" >
-                <p class="language-content">This is the language where I built my logic . I spent learning java Because thought exploring is what I should do now as College student .I have tried Android development with java and its pretty not so efficient to made regular android app If not needed hardware access. I learned Data Structure and Algorithm in Java due to this I have a breif understanding of data structure in most of language I know . I also tried to built a App which playes Audio over network in Java</p>
+    <a href="#summary" class="nav-element">Summary</a>
+    <a href="#skills" class="nav-element">Skills</a>
+    <a href="#projects" class="nav-element">Projects</a>
+    <a href="#experience" class="nav-element">Experience</a>
+    <a href="#education" class="nav-element">Education</a>
+    <a href="#linkedin-highlights" class="nav-element">LinkedIn Highlights</a>
+    <a href="#contact" class="nav-element">Contact</a>
 
+    <div class="social">
+      <a href="https://github.com/Pyrex01" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://linkedin.com/in/riyan--khan" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://www.instagram.com/pyrex.001/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    </div>
+  </nav>
 
-        </article>
+  <header class="hero">
+    <p class="hero-kicker">Software Engineer</p>
+    <h1 class="heading">Riyan Khan</h1>
+    <p class="hero-subtitle">
+      Java and Node.js Developer with 3+ years of experience designing scalable microservices and cloud-native applications.
+    </p>
+  </header>
 
+  <main class="container">
+    <article class="card" id="summary">
+      <h2>Summary</h2>
+      <p>
+        Java and Node.js Developer with 3+ years of experience designing and deploying scalable microservices and
+        cloud-native applications. Proficient in Java, Spring Boot, RESTful APIs, and AWS. Experienced in CI/CD,
+        containerization, and agile workflows with strong data structures, algorithms, and system design fundamentals.
+      </p>
+    </article>
 
-        <article class="content-tech-stack" id="techStack">
-                <h1 class="tech-stack-heading">Tech Stack</h1>
-                <div class="django-logo">
-                    <img class="element-logo" src="https://pyrex01.github.io/Pyrex01/assets/django.svg" alt="django">
-                </div>
-                <p class="django-text tech-text" >Django is not the only Backend Tech I know , but my personal opinion is Django is best for most common usage and thats enough , since it comes with built in tons of feature already all I have to do was focus on my buisness logic , created a website hosted it and pulled it down since It was just basic Ecommerce site with Otp verification.</p>
-                <div class="rest-logo">
-                    <img class="element-logo" style="width: 15vw;" src="https://pyrex01.github.io/Pyrex01/assets/Rest-logo-t.png" alt="Rest-logo">
-                </div>
-                <p class="rest-text tech-text" >I learned Django and was curious how do you make Android IOS apps and Websites with the same backend, came across on google with term REST-full API got curious and started digging found Django Rest-Frame-Work and found it efficient than Django's default templating system cuz I have to write HTML CSS and jinja tags in it, which makes creating attractive designs Difficult.</p>
-                <div class="react-logo">
-                    <img class="element-logo" style="width: 15vw;" src="https://pyrex01.github.io/Pyrex01/assets/react.png" alt="Rest-logo">
-                </div>
-                <p class="react-text tech-text" >I was building websites to practice and found out about SPA randomly and saw React on a blog read about it, learned it and since I know about REST API React was perfect pair, it makes me multiplying UI elements like a card and adding detail elements like loading gif way easy on top of that creating HTML CSS pages in react is a redundant job but it was still better than Django's templating engine.</p>
-                <div class="post-logo">
-                    <img class="element-logo" style="width: 22vw;" src="https://pyrex01.github.io/Pyrex01/assets/postgresql-logo.png" alt="Rest-logo">
-                </div>
-                <p class="post-text tech-text" >My every Tech element lays around Django, Every backend needed Database and I decided to learn one too but had a question which one is efficient and is different database are really different I Already know how to write SQL in MY-SQL DB and SQL are pretty much the same everywhere. looked in Django's document,and it says there Django by Default 4 Databases and works fine but It is built around PostgreSQL and it supports its high-end object-oriented features so learned Postgresql</p>
-                <div class="mong-logo">
-                    <img class="element-logo" style="width: 22vw;" src="https://pyrex01.github.io/Pyrex01/assets/MongoDB-Logo.wine.png" alt="Rest-logo">
-                </div>
-                <p class="mong-text tech-text" >My journey to MongoDB started from my Sem 5 subject. and I pretty much grasped its concepts and thought to connect it with Django and came across Mongo-Engine and its almost the same as Django's ORM or SQL-ALCHEMY of python, Although I haven't used it that much I still know its good because I don't have to create those normal forms here all I need to do is add some fix data and some not.  </p>
-                <div class="linux-logo">
-                    <img class="element-logo" style="width: 22vw;" src="https://pyrex01.github.io/Pyrex01/assets/linux.png" alt="Rest-logo">
-                </div>
-                <p class="linux-text tech-text" >Linux learning Started with gamming, I was all about the great gaming experience back then and saw ubuntu's desktop environment and Thought it was great and look, it was nothing like I expected but it was interesting as it is completely customizable and yes Raspberry-pi uses Linux as kernel and its just furthermore customized version of Debian, called Raspbian, and I have been using Debian for more than 6 months in a row. Basically, I have a very familiar feeling with Linux systems. </p>
-        </article>
+    <article class="card" id="skills">
+      <h2>Skills</h2>
+      <p><strong>Languages:</strong> Java, Node.js, Rust, SQL, Bash</p>
+      <p><strong>Frameworks:</strong> Spring Boot, Spring WebFlux, NestJS</p>
+      <p><strong>Databases:</strong> MySQL, PostgreSQL</p>
+      <p><strong>DevOps:</strong> Git, Docker, Kubernetes, CI/CD, AWS (S3, EC2, RDS, CloudWatch, Lambda)</p>
+    </article>
 
-        <article class="content-intrest" id="intest">
-            <h1>Intrests</h1>
-            <p>
-                As we have reached the end of the portfolio, yes so far all I learned was Web development. But my actual Intention lies with Mathematics. My goal is to learn Deep Learning, understand how Artificial neurons work and how they mimic the human brain as a processing unit. Machine learning and Artificial Intelligence what I presume will come After that.
-            </p>
-        </article>
-    </main>
-    <script src="/js/main.js"></script>
+    <article class="card" id="projects">
+      <h2>Projects</h2>
+
+      <div class="project-item">
+        <h3>Kryptoria (Blockchain App)</h3>
+        <ul>
+          <li>Built and optimized backend infrastructure using Node.js, Express.js, and Spring Boot for dynamic in-game NFT transactions.</li>
+          <li>Developed wallet connection flows for secure login, asset management, and blockchain interactions.</li>
+        </ul>
+      </div>
+
+      <div class="project-item">
+        <h3>Wrktalk (Real-time Chat)</h3>
+        <ul>
+          <li>Implemented secure historical message sync after re-installation to improve retention and user experience.</li>
+          <li>Architected low-latency group/private chat messaging with Socket.IO.</li>
+        </ul>
+      </div>
+
+      <div class="project-item">
+        <h3>BBPS Integration (Payment Gateway)</h3>
+        <ul>
+          <li>Implemented secure bill payment workflows with digital receipts and real-time transaction confirmations.</li>
+          <li>Built backend modules for bill fetching, validation, and multi-category payment processing.</li>
+        </ul>
+      </div>
+
+      <div class="project-item">
+        <h3>Abra (DeFi Bridge, Trading and Payments)</h3>
+        <ul>
+          <li>Engineered USD to USDC on-ramp/off-ramp flows for smooth fiat-crypto conversion.</li>
+          <li>Contributed to Talos trading integration and secure API communication for trade workflows.</li>
+        </ul>
+      </div>
+
+      <div class="project-item">
+        <h3>Abra-Fi (Solana + Spring WebFlux)</h3>
+        <ul>
+          <li>Led backend development integrating Solana SDK/RPC with reactive Spring WebFlux services.</li>
+          <li>Implemented transaction create/sign/submit/confirm flows and blockchain crawlers for on-chain state tracking.</li>
+        </ul>
+      </div>
+
+      <div class="project-item">
+        <h3>Personal Project: Walkie-Talkie App (Rust + Android)</h3>
+        <ul>
+          <li>Built a custom Rust audio-processing library integrated with native Android.</li>
+          <li>Implemented real-time microphone capture, encoding, and UDP-over-Ethernet transmission.</li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="card" id="experience">
+      <h2>Professional Experience</h2>
+      <h3>Software Engineer, Rejolut Solutions Pvt Ltd</h3>
+      <p><strong>May 2022 - Present | India</strong></p>
+      <ul>
+        <li>Designed and developed RESTful APIs using Spring Boot and Node.js for microservices-based enterprise systems.</li>
+        <li>Integrated Docker and Kubernetes workflows for scalable, reliable deployments.</li>
+        <li>Automated delivery pipelines with GitHub Actions for faster feature release cycles.</li>
+        <li>Actively contributed to code reviews and Agile sprint planning for quality and velocity improvements.</li>
+      </ul>
+    </article>
+
+    <article class="card" id="education">
+      <h2>Education</h2>
+      <p><strong>Bachelor of Science in Information Technology</strong> - Kalsekar Degree College (2019 - 2022)</p>
+      <p><strong>Master in Computer Application</strong> - Lovely Professional University (2022 - 2026)</p>
+    </article>
+
+    <article class="card" id="hobbies">
+      <h2>Hobbies and Interests</h2>
+      <ul>
+        <li>Exploring ARM and IoT devices.</li>
+        <li>Working with low-level languages including Rust, C, and Go.</li>
+        <li>Building custom network routing systems for Kubernetes environments.</li>
+      </ul>
+    </article>
+
+    <article class="card" id="linkedin-highlights">
+      <h2>LinkedIn Highlights</h2>
+      <div class="post-item">
+        <h3>Java + Solana + WebFlux in Production</h3>
+        <p>Shared hands-on insights on integrating Solana blockchain programs into Spring Boot + WebFlux backends with reactive RPC calls, clean microservice layers, and stable JVM performance under load.</p>
+      </div>
+      <div class="post-item">
+        <h3>GitHub Universe Recap Mumbai</h3>
+        <p>Highlighted community leadership, developer networking, and local ecosystem growth through GitHub User Group Mumbai initiatives.</p>
+      </div>
+      <div class="post-item">
+        <h3>Self-hosted Gitea on AWS</h3>
+        <p>Detailed a secure private-subnet setup with Dockerized Gitea, Act Runners, and CI/CD for Java and Node.js workloads.</p>
+      </div>
+      <div class="post-item">
+        <h3>Neovim-first Engineering Workflow</h3>
+        <p>Shared migration from heavyweight IDEs to a lightweight keyboard-centric Neovim workflow focused on speed and efficiency.</p>
+      </div>
+      <div class="post-item">
+        <h3>Headless Local Game Streaming Setup</h3>
+        <p>Documented a network engineering setup using Sunshine, Moonlight, and WiFi 6 for low-latency remote streaming.</p>
+      </div>
+    </article>
+
+    <article class="card" id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:riyankhanpyrex01@gmail.com">riyankhanpyrex01@gmail.com</a></p>
+      <p>Phone: <a href="tel:+917304100368">+91 7304100368</a></p>
+      <p>Location: Mumbai, India</p>
+      <p>GitHub: <a href="https://github.com/Pyrex01" target="_blank" rel="noopener noreferrer">github.com/Pyrex01</a></p>
+      <p>LinkedIn: <a href="https://linkedin.com/in/riyan--khan" target="_blank" rel="noopener noreferrer">linkedin.com/in/riyan--khan</a></p>
+      <p>Portfolio: <a href="https://pyrex01.github.io/Pyrex01/" target="_blank" rel="noopener noreferrer">pyrex01.github.io/Pyrex01/</a></p>
+    </article>
+  </main>
+
+  <script src="./js/main.js"></script>
 </body>
 </html>
