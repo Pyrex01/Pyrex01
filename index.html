@@ -4,175 +4,318 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link href="./css/intialized.css?v=20260307" rel="stylesheet">
-  <link href="./css/main.css?v=20260307" rel="stylesheet">
-  <title>Riyan Khan | Portfolio</title>
+  <title>Riyan Khan | Backend Software Engineer - Java, Spring WebFlux, AWS</title>
+  <meta name="description" content="Riyan Khan is a Backend Software Engineer with 4+ years of experience building scalable microservices, reactive applications and cloud-native fintech and blockchain platforms using Java, Spring Boot, Spring WebFlux, PostgreSQL, Redis and AWS.">
+  <meta name="theme-color" content="#0b1020">
+  <meta property="og:title" content="Riyan Khan | Backend Software Engineer">
+  <meta property="og:description" content="4+ years building scalable microservices, reactive systems and fintech/blockchain platforms with Java, Spring WebFlux and AWS.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pyrex01.github.io/Pyrex01/">
+  <link href="./css/intialized.css?v=20261223" rel="stylesheet">
+  <link href="./css/main.css?v=20261223" rel="stylesheet">
 </head>
 <body>
-  <img class="bg" src="./assets/page-bg.jpg?v=20260307" alt="Background texture">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="bg-glow" aria-hidden="true"></div>
 
-  <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav">
-    Menu
-  </button>
-
-  <nav class="navbar" id="site-nav">
-    <img class="profile-image" src="./assets/profile.png?v=20260307" alt="Riyan Khan profile picture">
-
-    <a href="#summary" class="nav-element">Summary</a>
-    <a href="#skills" class="nav-element">Skills</a>
-    <a href="#projects" class="nav-element">Projects</a>
-    <a href="#experience" class="nav-element">Experience</a>
-    <a href="#education" class="nav-element">Education</a>
-    <a href="#linkedin-highlights" class="nav-element">LinkedIn Highlights</a>
-    <a href="#contact" class="nav-element">Contact</a>
-
-    <div class="social">
-      <a href="https://github.com/Pyrex01" target="_blank" rel="noopener noreferrer">GitHub</a>
-      <a href="https://linkedin.com/in/riyan--khan" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-      <a href="https://www.instagram.com/pyrex.001/" target="_blank" rel="noopener noreferrer">Instagram</a>
-    </div>
-  </nav>
-
-  <header class="hero">
-    <p class="hero-kicker">Software Engineer</p>
-    <h1 class="heading">Riyan Khan</h1>
-    <p class="hero-subtitle">
-      Java and Node.js Developer with 3+ years of experience designing scalable microservices and cloud-native applications.
-    </p>
+  <header class="topbar" id="top">
+    <a class="brand" href="#hero" aria-label="Riyan Khan - home">RK<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Primary">
+      <a href="#about" class="nav-element">About</a>
+      <a href="#experience" class="nav-element">Experience</a>
+      <a href="#projects" class="nav-element">Projects</a>
+      <a href="#skills" class="nav-element">Skills</a>
+      <a href="#education" class="nav-element">Education</a>
+      <a href="#contact" class="nav-element nav-cta">Hire me</a>
+    </nav>
   </header>
 
-  <main class="container">
-    <article class="card" id="summary">
-      <h2>Summary</h2>
-      <p>
-        Java and Node.js Developer with 3+ years of experience designing and deploying scalable microservices and
-        cloud-native applications. Proficient in Java, Spring Boot, RESTful APIs, and AWS. Experienced in CI/CD,
-        containerization, and agile workflows with strong data structures, algorithms, and system design fundamentals.
+  <section class="hero" id="hero">
+    <div class="hero-text">
+      <p class="badge"><span class="dot"></span> Open to backend engineering roles</p>
+      <h1 class="heading">Hi, I'm <span class="grad">Riyan Khan</span></h1>
+      <p class="hero-role">Backend Software Engineer</p>
+      <p class="hero-subtitle">
+        I build <strong>fast, reliable, reactive backends</strong> for fintech and blockchain products:
+        real-time trading systems, payment gateways and on-chain integrations, using
+        Java, Spring WebFlux, PostgreSQL, Redis and AWS.
       </p>
-    </article>
-
-    <article class="card" id="skills">
-      <h2>Skills</h2>
-      <p><strong>Languages:</strong> Java, Node.js, Rust, SQL, Bash</p>
-      <p><strong>Frameworks:</strong> Spring Boot, Spring WebFlux, NestJS</p>
-      <p><strong>Databases:</strong> MySQL, PostgreSQL</p>
-      <p><strong>DevOps:</strong> Git, Docker, Kubernetes, CI/CD, AWS (S3, EC2, RDS, CloudWatch, Lambda)</p>
-    </article>
-
-    <article class="card" id="projects">
-      <h2>Projects</h2>
-
-      <div class="project-item">
-        <h3>Kryptoria (Blockchain App)</h3>
-        <ul>
-          <li>Built and optimized backend infrastructure using Node.js, Express.js, and Spring Boot for dynamic in-game NFT transactions.</li>
-          <li>Developed wallet connection flows for secure login, asset management, and blockchain interactions.</li>
-        </ul>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="mailto:riyankhanpyrex01@gmail.com">Email me</a>
+        <a class="btn btn-ghost" href="./Riyan_Khan_Resume.pdf" target="_blank" rel="noopener noreferrer" download>Download Resume</a>
+        <a class="btn btn-ghost" href="https://linkedin.com/in/riyan--khan" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="btn btn-ghost" href="https://github.com/Pyrex01" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
-
-      <div class="project-item">
-        <h3>Wrktalk (Real-time Chat)</h3>
-        <ul>
-          <li>Implemented secure historical message sync after re-installation to improve retention and user experience.</li>
-          <li>Architected low-latency group/private chat messaging with Socket.IO.</li>
-        </ul>
-      </div>
-
-      <div class="project-item">
-        <h3>BBPS Integration (Payment Gateway)</h3>
-        <ul>
-          <li>Implemented secure bill payment workflows with digital receipts and real-time transaction confirmations.</li>
-          <li>Built backend modules for bill fetching, validation, and multi-category payment processing.</li>
-        </ul>
-      </div>
-
-      <div class="project-item">
-        <h3>Abra (DeFi Bridge, Trading and Payments)</h3>
-        <ul>
-          <li>Engineered USD to USDC on-ramp/off-ramp flows for smooth fiat-crypto conversion.</li>
-          <li>Contributed to Talos trading integration and secure API communication for trade workflows.</li>
-        </ul>
-      </div>
-
-      <div class="project-item">
-        <h3>Abra-Fi (Solana + Spring WebFlux)</h3>
-        <ul>
-          <li>Led backend development integrating Solana SDK/RPC with reactive Spring WebFlux services.</li>
-          <li>Implemented transaction create/sign/submit/confirm flows and blockchain crawlers for on-chain state tracking.</li>
-        </ul>
-      </div>
-
-      <div class="project-item">
-        <h3>Personal Project: Walkie-Talkie App (Rust + Android)</h3>
-        <ul>
-          <li>Built a custom Rust audio-processing library integrated with native Android.</li>
-          <li>Implemented real-time microphone capture, encoding, and UDP-over-Ethernet transmission.</li>
-        </ul>
-      </div>
-    </article>
-
-    <article class="card" id="experience">
-      <h2>Professional Experience</h2>
-      <h3>Software Engineer, Rejolut Solutions Pvt Ltd</h3>
-      <p><strong>May 2022 - Present | India</strong></p>
-      <ul>
-        <li>Designed and developed RESTful APIs using Spring Boot and Node.js for microservices-based enterprise systems.</li>
-        <li>Integrated Docker and Kubernetes workflows for scalable, reliable deployments.</li>
-        <li>Automated delivery pipelines with GitHub Actions for faster feature release cycles.</li>
-        <li>Actively contributed to code reviews and Agile sprint planning for quality and velocity improvements.</li>
+      <ul class="hero-meta">
+        <li>Mumbai, India</li>
+        <li>Currently at Jainam Broking Ltd</li>
       </ul>
-    </article>
+    </div>
+    <div class="hero-photo">
+      <div class="photo-ring">
+        <img class="profile-image" src="./assets/profile.png?v=20261223" alt="Riyan Khan profile picture" width="320" height="320">
+      </div>
+    </div>
+  </section>
 
-    <article class="card" id="education">
-      <h2>Education</h2>
-      <p><strong>Bachelor of Science in Information Technology</strong> - Kalsekar Degree College (2019 - 2022)</p>
-      <p><strong>Master in Computer Application</strong> - Lovely Professional University (2022 - 2026)</p>
-    </article>
+  <section class="stats" aria-label="Highlights">
+    <div class="stat"><strong>4+</strong><span>Years of experience</span></div>
+    <div class="stat"><strong>Real-time</strong><span>NSE trading systems</span></div>
+    <div class="stat"><strong>Solana &middot; DeFi</strong><span>Blockchain integrations</span></div>
+    <div class="stat"><strong>Reactive</strong><span>Non-blocking microservices</span></div>
+  </section>
 
-    <article class="card" id="hobbies">
-      <h2>Hobbies and Interests</h2>
-      <ul>
-        <li>Exploring ARM and IoT devices.</li>
-        <li>Working with low-level languages including Rust, C, and Go.</li>
-        <li>Building custom network routing systems for Kubernetes environments.</li>
+  <main class="container" id="main">
+    <section class="section" id="about">
+      <h2 class="section-title">About</h2>
+      <p class="lead">
+        Backend Software Engineer with <strong>4+ years</strong> of experience developing scalable microservices,
+        reactive applications and cloud-native solutions. I specialise in Java, Spring Boot, Spring WebFlux,
+        PostgreSQL, Redis and AWS, with hands-on experience building financial platforms, blockchain
+        integrations and event-driven systems.
+      </p>
+      <p class="lead">
+        I have a strong foundation in distributed systems, RESTful APIs, CI/CD, Docker, Kubernetes and system
+        design, and I focus on performance, reliability and maintainability.
+      </p>
+    </section>
+
+    <section class="section" id="experience">
+      <h2 class="section-title">Experience</h2>
+      <div class="timeline">
+        <article class="job">
+          <div class="job-head">
+            <div>
+              <h3>Software Engineer</h3>
+              <p class="company">Jainam Broking Ltd</p>
+            </div>
+            <p class="when">Apr 2026 &ndash; Present <span>India</span></p>
+          </div>
+          <ul>
+            <li>Designed and built a high-performance <strong>F&amp;O Margin Calculator</strong> with Java, Spring WebFlux and reactive programming, enabling real-time margin computation for NSE derivative contracts.</li>
+            <li>Built a scalable, <strong>event-driven Price Alert platform</strong> that monitors live market prices during trading hours and delivers low-latency alerts on user-defined conditions.</li>
+            <li>Developed backend services for <strong>Digital KYC</strong> workflows: document validation, customer onboarding and regulatory compliance.</li>
+            <li>Implemented <strong>Redis</strong> caching and asynchronous event processing to raise throughput and cut latency in market data processing.</li>
+            <li>Designed resilient microservices with PostgreSQL, R2DBC and Spring WebFlux for non-blocking performance under high concurrent market traffic.</li>
+            <li>Worked with frontend, QA and product teams to ship production-ready trading platform features in Agile sprints.</li>
+          </ul>
+          <div class="chips">
+            <span>Java</span><span>Spring WebFlux</span><span>R2DBC</span><span>PostgreSQL</span><span>Redis</span>
+          </div>
+        </article>
+
+        <article class="job">
+          <div class="job-head">
+            <div>
+              <h3>Software Engineer</h3>
+              <p class="company">Rejolut Solutions Pvt Ltd</p>
+            </div>
+            <p class="when">May 2022 &ndash; Apr 2026 <span>India</span></p>
+          </div>
+          <ul>
+            <li>Designed and developed <strong>RESTful APIs</strong> with Spring Boot and Node.js for enterprise applications, working with cross-functional teams to deliver scalable microservices.</li>
+            <li>Containerised services with <strong>Docker</strong> and managed orchestration with <strong>Kubernetes</strong> for scalable deployments.</li>
+            <li>Automated deployment pipelines with <strong>GitHub Actions</strong>, enabling efficient CI/CD and faster feature releases.</li>
+            <li>Took part in code reviews, architecture discussions and sprint planning to improve code quality and delivery velocity.</li>
+            <li>Contributed to <strong>blockchain, DeFi, payment gateway and real-time communication</strong> platforms using Spring Boot, Spring WebFlux, NestJS and Node.js.</li>
+          </ul>
+          <div class="chips">
+            <span>Spring Boot</span><span>Node.js</span><span>NestJS</span><span>Docker</span><span>Kubernetes</span><span>GitHub Actions</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <h2 class="section-title">Featured Projects</h2>
+
+      <h3 class="group-title">Built at Jainam Broking <span>Fintech &middot; NSE / BSE / MCX</span></h3>
+      <div class="grid">
+        <article class="card card-feature">
+          <p class="tag">Trading &middot; Derivatives</p>
+          <h3>F&amp;O Margin Calculator</h3>
+          <p class="sub">Java &middot; Spring WebFlux &middot; Redis &middot; PostgreSQL (R2DBC)</p>
+          <ul>
+            <li>Reactive margin engine that computes real-time margin requirements for NSE derivative contracts.</li>
+            <li>Companion <strong>margin-data jobs</strong> that schedule, download and parse exchange-published <strong>SPAN, VaR and exposure</strong> files from NSE, BSE and MCX, then cache them in Redis and PostgreSQL for the engine.</li>
+            <li>Non-blocking end to end, with Redis-backed lookups to keep latency low under heavy concurrent market traffic.</li>
+            <li>Validated against other brokers' margin figures with QA tooling and scenario matrices.</li>
+          </ul>
+          <div class="chips"><span>Spring WebFlux</span><span>R2DBC</span><span>Redis</span><span>SPAN / VaR</span><span>Docker</span></div>
+        </article>
+
+        <article class="card">
+          <p class="tag">Real-time &middot; Events</p>
+          <h3>Price Alert System</h3>
+          <p class="sub">Event-driven market monitoring</p>
+          <ul>
+            <li>Streams live exchange ticks over WebSocket and evaluates user-defined price, volume and OI alerts per tick.</li>
+            <li>Supports cross-above / cross-below detection, so alerts fire only on real transitions and never re-trigger.</li>
+            <li>Delivers notifications over multiple channels (SMS, email, WhatsApp, push, Telegram, WebSocket, webhook).</li>
+            <li>Built with Redis alert indexing, Kafka event processing, auto-reconnect and graceful shutdown around market hours.</li>
+          </ul>
+          <div class="chips"><span>WebFlux</span><span>Kafka</span><span>Redis</span><span>R2DBC</span><span>OAuth2</span></div>
+        </article>
+
+        <article class="card">
+          <p class="tag">AI &middot; LLM Agents</p>
+          <h3>Smart Suggestions</h3>
+          <p class="sub">LangGraph4j + Spring AI</p>
+          <ul>
+            <li>Agentic suggestion workflow (intake, research, draft, review, finalize) with a reviewer loop that sends weak drafts back for rework.</li>
+            <li>Redis-backed storage for chats, charts and feedback, plus vector indexes for news and corporate actions.</li>
+            <li>Reactive Spring backend with a web frontend, using Redis Stack (RediSearch) for retrieval.</li>
+          </ul>
+          <div class="chips"><span>LangGraph4j</span><span>Spring AI</span><span>Redis Vector</span><span>WebFlux</span></div>
+        </article>
+      </div>
+
+      <h3 class="group-title">Built at Rejolut Solutions <span>Blockchain &middot; DeFi &middot; Payments</span></h3>
+      <div class="grid">
+        <article class="card card-feature">
+          <p class="tag">Blockchain &middot; Solana</p>
+          <h3>Abra-Fi</h3>
+          <p class="sub">Solana + Spring WebFlux</p>
+          <ul>
+            <li>Spearheaded end-to-end backend development, integrating Solana blockchain capabilities with reactive microservices.</li>
+            <li>Integrated Solana SDK / RPC with Spring WebFlux for non-blocking smart contract interactions.</li>
+            <li>Implemented program invocation flows: transaction creation, signing, submission and confirmation handling.</li>
+            <li>Built blockchain crawlers to fetch and process on-chain data for accurate state tracking.</li>
+            <li>Designed Project Reactor pipelines for high-volume blockchain events with low latency and backpressure control.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <p class="tag">DeFi &middot; Payments</p>
+          <h3>Abra</h3>
+          <p class="sub">Bridge, Trading &amp; Payments Integration</p>
+          <ul>
+            <li>Engineered reliable USD &harr; USDC on-ramp and off-ramp flows for DeFi users.</li>
+            <li>Integrated <strong>Rails.io</strong> for high-throughput crypto payments and settlement.</li>
+            <li>Contributed to the <strong>Talos</strong> trading integration: trade execution workflows and secure API communication.</li>
+            <li>Ensured accurate trade lifecycle handling and reconciliation with blockchain and platform teams.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <p class="tag">Fintech</p>
+          <h3>BBPS Integration</h3>
+          <p class="sub">Payment gateway integration</p>
+          <ul>
+            <li>Built secure payment workflows with instant digital receipts and real-time transaction confirmations.</li>
+            <li>Developed backend modules for bill fetching, validation and payment across multiple BBPS biller categories.</li>
+            <li>Worked with frontend engineers on a bill payment dashboard that simplifies bill management.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <p class="tag">Blockchain &middot; NFT</p>
+          <h3>Kryptoria</h3>
+          <p class="sub">Blockchain-based app</p>
+          <ul>
+            <li>Built and optimised backend infrastructure with Node.js, Express.js and Spring Boot to support dynamic in-game NFT asset transactions.</li>
+            <li>Designed the wallet connection module, integrating major crypto wallets for secure login, asset management and blockchain interactions.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <p class="tag">Real-time</p>
+          <h3>Wrktalk</h3>
+          <p class="sub">Real-time chat application</p>
+          <ul>
+            <li>Architected real-time messaging with Socket.IO for reliable, low-latency group and private chats.</li>
+            <li>Built cross-platform features for secure retrieval and sync of message history after new installs, improving retention.</li>
+          </ul>
+        </article>
+      </div>
+
+      <h2 class="section-title sub-title">Personal Projects</h2>
+      <div class="grid">
+        <article class="card card-feature">
+          <p class="tag">AI &middot; LLM</p>
+          <h3>AI Judge</h3>
+          <p class="sub">LLM-powered debate platform</p>
+          <ul>
+            <li>Real-time platform where friends join private courtrooms and debate any topic while an LLM acts as an impartial judge.</li>
+            <li>Backend in Java Spring WebFlux for low-latency messaging, room management and asynchronous AI interactions.</li>
+            <li>LLM tool-calling for evidence gathering and fact-checking, so the judge verifies claims before giving a verdict.</li>
+            <li>Extensible design for external search providers, citation systems and multiple AI models.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <p class="tag">Systems &middot; Rust</p>
+          <h3>Walkie-Talkie App</h3>
+          <p class="sub">Rust + Android</p>
+          <ul>
+            <li>Wrote a custom <strong>Rust</strong> library for low-level, CPU-efficient audio processing, integrated with native Android.</li>
+            <li>Built real-time voice communication: mic capture, encoding and <strong>UDP</strong> transmission over local Ethernet with minimal latency.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills">
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <div class="chips"><span>Java</span><span>Node.js</span><span>Rust</span><span>SQL</span><span>Bash</span></div>
+        </div>
+        <div class="skill-group">
+          <h3>Frameworks</h3>
+          <div class="chips"><span>Spring Boot</span><span>Spring WebFlux</span><span>NestJS</span></div>
+        </div>
+        <div class="skill-group">
+          <h3>Databases</h3>
+          <div class="chips"><span>PostgreSQL</span><span>MySQL</span></div>
+        </div>
+        <div class="skill-group">
+          <h3>DevOps &amp; Cloud</h3>
+          <div class="chips"><span>Git</span><span>Docker</span><span>Kubernetes</span><span>CI/CD</span><span>AWS S3</span><span>AWS EC2</span><span>AWS RDS</span><span>CloudWatch</span><span>Lambda</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <h2 class="section-title">Education</h2>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>Master in Computer Application</h3>
+          <p class="sub">Lovely Professional University</p>
+          <p class="when-sm">2022 &ndash; 2026</p>
+        </article>
+        <article class="card">
+          <h3>B.Sc. in Information Technology</h3>
+          <p class="sub">Kalsekar Degree College</p>
+          <p class="when-sm">2019 &ndash; 2022</p>
+        </article>
+      </div>
+      <p class="interests"><strong>Interests:</strong> exploring ARM and IoT devices &middot; low-level languages (Rust, C, Go)</p>
+    </section>
+
+    <section class="section contact" id="contact">
+      <h2 class="section-title">Let's work together</h2>
+      <p class="lead">I'm open to backend and distributed-systems roles. The fastest way to reach me is by email.</p>
+      <div class="cta-row center">
+        <a class="btn btn-primary" href="mailto:riyankhanpyrex01@gmail.com">riyankhanpyrex01@gmail.com</a>
+        <a class="btn btn-ghost" href="tel:+917304100368">+91 73041 00368</a>
+      </div>
+      <ul class="links">
+        <li><a href="https://linkedin.com/in/riyan--khan" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://github.com/Pyrex01" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://pyrex01.github.io/Pyrex01/" target="_blank" rel="noopener noreferrer">Portfolio</a></li>
       </ul>
-    </article>
-
-    <article class="card" id="linkedin-highlights">
-      <h2>LinkedIn Highlights</h2>
-      <div class="post-item">
-        <h3>Java + Solana + WebFlux in Production</h3>
-        <p>Shared hands-on insights on integrating Solana blockchain programs into Spring Boot + WebFlux backends with reactive RPC calls, clean microservice layers, and stable JVM performance under load.</p>
-      </div>
-      <div class="post-item">
-        <h3>GitHub Universe Recap Mumbai</h3>
-        <p>Highlighted community leadership, developer networking, and local ecosystem growth through GitHub User Group Mumbai initiatives.</p>
-      </div>
-      <div class="post-item">
-        <h3>Self-hosted Gitea on AWS</h3>
-        <p>Detailed a secure private-subnet setup with Dockerized Gitea, Act Runners, and CI/CD for Java and Node.js workloads.</p>
-      </div>
-      <div class="post-item">
-        <h3>Neovim-first Engineering Workflow</h3>
-        <p>Shared migration from heavyweight IDEs to a lightweight keyboard-centric Neovim workflow focused on speed and efficiency.</p>
-      </div>
-      <div class="post-item">
-        <h3>Headless Local Game Streaming Setup</h3>
-        <p>Documented a network engineering setup using Sunshine, Moonlight, and WiFi 6 for low-latency remote streaming.</p>
-      </div>
-    </article>
-
-    <article class="card" id="contact">
-      <h2>Contact</h2>
-      <p>Email: <a href="mailto:riyankhanpyrex01@gmail.com">riyankhanpyrex01@gmail.com</a></p>
-      <p>Phone: <a href="tel:+917304100368">+91 7304100368</a></p>
-      <p>Location: Mumbai, India</p>
-      <p>GitHub: <a href="https://github.com/Pyrex01" target="_blank" rel="noopener noreferrer">github.com/Pyrex01</a></p>
-      <p>LinkedIn: <a href="https://linkedin.com/in/riyan--khan" target="_blank" rel="noopener noreferrer">linkedin.com/in/riyan--khan</a></p>
-      <p>Portfolio: <a href="https://pyrex01.github.io/Pyrex01/" target="_blank" rel="noopener noreferrer">pyrex01.github.io/Pyrex01/</a></p>
-    </article>
+    </section>
   </main>
 
-  <script src="./js/main.js?v=20260307"></script>
+  <footer class="footer">
+    <p>&copy; <span id="year">2026</span> Riyan Khan &middot; Mumbai, India</p>
+  </footer>
+
+  <script src="./js/main.js?v=20261223"></script>
 </body>
 </html>
